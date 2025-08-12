@@ -46,7 +46,7 @@ The project is based on **Project 3’s kernel module** and extends it with mult
 ## 🚀 Setup & Usage
 
 ### 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/cse330-zombie-killer.git
+git clone [https://github.com/YOUR_USERNAME/cse330-zombie-killer.git](https://github.com/kkauserr/zombie-killer-prod-con)
 cd cse330-zombie-killer/source_code
 2. Build the module
 make
